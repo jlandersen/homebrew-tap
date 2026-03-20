@@ -5,21 +5,21 @@
 class Kube3d < Formula
   desc "3D Kubernetes cluster visualizer inspired by Jurassic Park"
   homepage "https://github.com/jlandersen/k8s-unix-system"
-  version "1.3.0"
+  version "1.4.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jlandersen/k8s-unix-system/releases/download/v1.3.0/kube3d_1.3.0_darwin_amd64.tar.gz"
-      sha256 "d925e4aeed6672e1357e6a832b14a3920cfbf9363d80cbe28fd790fe1d7e848f"
+      url "https://github.com/jlandersen/k8s-unix-system/releases/download/v1.4.0/kube3d_1.4.0_darwin_amd64.tar.gz"
+      sha256 "eb83a13631b4a186088663300fecd6c26060cf9f64f2637fb558d90b7dfe85b2"
 
       define_method(:install) do
         bin.install "kube3d"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jlandersen/k8s-unix-system/releases/download/v1.3.0/kube3d_1.3.0_darwin_arm64.tar.gz"
-      sha256 "b72a291648a88909d001588cdee5b2d99f03a2ea3c24307c443dd9cd4f28c37d"
+      url "https://github.com/jlandersen/k8s-unix-system/releases/download/v1.4.0/kube3d_1.4.0_darwin_arm64.tar.gz"
+      sha256 "fcfadd0f3835784e99e60bef7fca695ae140c130d827d16f8ddcc31b5a8d1e48"
 
       define_method(:install) do
         bin.install "kube3d"
@@ -29,15 +29,15 @@ class Kube3d < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jlandersen/k8s-unix-system/releases/download/v1.3.0/kube3d_1.3.0_linux_amd64.tar.gz"
-      sha256 "0392a5c90ee992db52fb2202b73debafae0b68c02048db3edb64a3eb1812f558"
+      url "https://github.com/jlandersen/k8s-unix-system/releases/download/v1.4.0/kube3d_1.4.0_linux_amd64.tar.gz"
+      sha256 "8add66f2a778013f584fd2d3845e76b6db8ad481549da47cef68e357ae64c173"
       define_method(:install) do
         bin.install "kube3d"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jlandersen/k8s-unix-system/releases/download/v1.3.0/kube3d_1.3.0_linux_arm64.tar.gz"
-      sha256 "9ec13c251bb62867ec47351cbb7b2fc4a2e3b948138e41d6f906cb7b48b87690"
+      url "https://github.com/jlandersen/k8s-unix-system/releases/download/v1.4.0/kube3d_1.4.0_linux_arm64.tar.gz"
+      sha256 "172a957ea215780840de85c8550d0a895061f6f1b195283bd2c4422bcb8cad91"
       define_method(:install) do
         bin.install "kube3d"
       end
